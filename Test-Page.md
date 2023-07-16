@@ -3,9 +3,10 @@ test content
 
 test table...
 
+
 Node |  Permission | Default
 ------------- | ------------- | -------------
-pvpstats.cleanup | remove duplicate names | 🟡 op
+![acacia_door_bottom](https://github.com/AllYourBlocks/ChunkWars/assets/85025007/57a1d9be-3637-4b17-a294-21067b9ecc92) pvpstats.cleanup | remove duplicate names | 🟡 op
 pvpstats.config | read and alter config values | 🟡 op
 pvpstats.count | have your kills counted | 🟢 true
 pvpstats.debug | start and stop debugging | 🟡 op
