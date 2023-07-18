@@ -1,0 +1,1 @@
+Every chest in Chunk Wars is pre-populated, and tested against the Minecraft loot tables to ensure that the game is as close to vanilla as possible.
