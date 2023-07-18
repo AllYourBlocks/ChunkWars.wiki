@@ -5,32 +5,32 @@ There are 16 unique chunks, and The End 'chunks' makes 17 in total.
 bit of info on each chunk along with a screenshot, and a link?!
 
 Tier 1
-Home
+- Home
 
 Tier 2
-Village
-Desert
-Jungle
+- Village
+- Desert
+- Jungle
 
 Tier 3
-Ocean
-Ice Spikes
-Swamp
-Flower Forest (Cherry Grove)
+- Ocean
+- Ice Spikes
+- Swamp
+- Cherry Grove
 
 Tier 4
-Mushroom Island
-Woodland Mansion
-Pillager Outpost
-Mountain
+- Mushroom Island
+- Woodland Mansion
+- Pillager Outpost
+- Mountain
 
 Tier 5
-Nether
-Badlands
-Bastion
+- Nether
+- Badlands
+- Bastion
 
 Tier 6
-Nether Fortress
+- Nether Fortress
 
 Tier 7
-The End
+- The End
