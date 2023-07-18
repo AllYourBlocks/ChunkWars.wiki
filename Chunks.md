@@ -4,37 +4,6 @@ There are 16 unique chunks, and The End 'chunks' makes 17 in total.
 
 bit of info on each chunk along with a screenshot, and a link?!
 
-Tier 1
-- Home
-
-Tier 2
-- Village
-- Desert
-- Jungle
-
-Tier 3
-- Ocean
-- Ice Spikes
-- Swamp
-- Cherry Grove
-
-Tier 4
-- Mushroom Island
-- Woodland Mansion
-- Pillager Outpost
-- Mountain
-
-Tier 5
-- Nether
-- Badlands
-- Bastion
-
-Tier 6
-- Nether Fortress
-
-Tier 7
-- The End
-
 
 
 
@@ -42,7 +11,6 @@ Tier 7
 
 
 # Home
-
 
 # Village
 
@@ -67,6 +35,8 @@ Tier 7
 # Badlands
 
 # Mushroom Island
+
+The Mushroom Island is home to the Ruined Portal, which when lit will spawn the Nether, Nether Fortress, and Bastion chunks nearest to it. 
 
 # Nether
 
