@@ -1,1 +1,0 @@
-Tutorial (is this just a better name for How to Play, or a worse name for How to Play.
