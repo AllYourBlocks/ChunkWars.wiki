@@ -1,1 +1,5 @@
-Every chest in Chunk Wars is pre-populated, and tested against the Minecraft loot tables to ensure that the game is as close to vanilla as possible.
+Every Chest, Trapped Chest, and Minecart with Chest in Chunk Wars is pre-populated and manually tested against the Minecraft loot tables to ensure that each game of Chunk Wars is as close to the vanilla experience as possible.
+
+This includes the Trapped Chests in the Woodland Mansion
+
+Minecarts with Chests (in Abandoned Mineshafts)
