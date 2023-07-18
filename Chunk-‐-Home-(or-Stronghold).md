@@ -1,1 +1,0 @@
-Home (or Stronghold) Chunk
