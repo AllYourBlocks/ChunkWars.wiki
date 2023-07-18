@@ -18,3 +18,5 @@ pvpstats.top | get other player's statistics | 🟢 true
 pvpstats.nonewbie | the player does not need noob protection | 🟢 true
 pvpstats.wipe | wipe statistics completely | 🟡 op
 
+
+![acacia_door_bottom](https://github.com/AllYourBlocks/ChunkWars/assets/85025007/57a1d9be-3637-4b17-a294-21067b9ecc92) 
