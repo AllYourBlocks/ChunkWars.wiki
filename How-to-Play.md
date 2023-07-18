@@ -5,9 +5,13 @@ Link to Chunk Wars Tutorial video on YouTube
 Review the key elements of gameplay
 
 Bed
+
 Sleep in Bed
+
 Protect your Bed
+
 Not allowed to move your Bed
+
 Not allowed to craft a new Bed
 You are allowed to steal your opponents' beds and use them as your own
 If you steal your opponents' bed you must place it in the same spot your bed started out
