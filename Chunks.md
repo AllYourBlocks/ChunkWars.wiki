@@ -34,3 +34,42 @@ Tier 6
 
 Tier 7
 - The End
+
+
+
+
+
+
+
+
+
+## Home
+
+Village
+Desert
+Jungle
+
+Ocean
+Ice Spikes
+Swamp
+Cherry Grove
+
+Mushroom Island
+Woodland Mansion
+Pillager Outpost
+Mountain
+
+Nether
+Badlands
+Bastion
+
+Nether Fortress
+The End
+
+
+
+
+
+
+
+
