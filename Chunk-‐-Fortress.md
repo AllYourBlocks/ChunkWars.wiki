@@ -1,1 +1,0 @@
-Nether Fortress Chunk
