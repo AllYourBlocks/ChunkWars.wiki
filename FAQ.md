@@ -1,10 +1,11 @@
-Frequently Asked Questions
+# Frequently Asked Questions
 
 Here's a list of questions that regularly get asked about Chunk Wars, along with the answers to all of them.
 
 If your question isn't answer here, or covered elsehwere in the wiki, please hop onto my Discord server and ask in the Chunk Wars channel there; [Discord Instant Invite Link](LINK)
 
-Why don't you make all the chests have random contents each game?
+
+## Why don't you make all the chests have random contents each game?
 
 Every Chest, Trapped Chest, and Minecart with Chest in Chunk Wars has been pre-populated and manually tested against the Minecraft loot tables to ensure that each game of Chunk Wars is as close to the vanilla experience as possible.
 
