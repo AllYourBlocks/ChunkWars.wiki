@@ -1,1 +1,1 @@
-Welcome to the ChunkWars wiki!
+Welcome to the ChunkWars wiki
