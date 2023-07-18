@@ -25,6 +25,7 @@ bit of info on each chunk along with a screenshot, and a link?!
 # Swamp
 
 # Cherry Grove
+(formerly Flower Forest)
 
 # Woodland Mansion
 
@@ -33,6 +34,7 @@ bit of info on each chunk along with a screenshot, and a link?!
 # Mountain
 
 # Badlands
+(formerly Mesa)
 
 # Mushroom Island
 
