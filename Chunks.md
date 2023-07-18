@@ -41,34 +41,40 @@ Tier 7
 
 
 
-
-
-## Home
-
+# Home
 
 
 # Village
 
-## Desert
+# Desert
 
-### Jungle
+# Jungle
 
-Ocean
-Ice Spikes
-Swamp
-Cherry Grove
+# Ocean
 
-Mushroom Island
-Woodland Mansion
-Pillager Outpost
-Mountain
+# Ice Spikes
 
-Nether
-Badlands
-Bastion
+# Swamp
 
-Nether Fortress
-The End
+# Cherry Grove
+
+# Woodland Mansion
+
+# Pillager Outpost
+
+# Mountain
+
+# Badlands
+
+# Mushroom Island
+
+# Nether
+
+# Bastion
+
+# Nether Fortress
+
+# The End
 
 
 
