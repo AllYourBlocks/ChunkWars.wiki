@@ -45,9 +45,13 @@ Tier 7
 
 ## Home
 
-Village
-Desert
-Jungle
+
+
+# Village
+
+## Desert
+
+### Jungle
 
 Ocean
 Ice Spikes
