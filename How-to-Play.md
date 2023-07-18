@@ -22,22 +22,3 @@ If you steal your opponents' bed you must place it in the same spot your bed sta
 
 
 
-
-
-
-ollowing Things:
-
-[Minecraft items](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#items)
-[Economy money](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#economy-money)
-[Commands](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#commands)
-[Permissions](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#permissions)
-[Potion effects](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#potion-effects)
-When used as rewards, it is also possible for Things to be groups of multiple Things, a random selection from a list of Things, or nothing:
-
-[Advanced features](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#advanced-features)
-[Grouping](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#thing-grouping)
-[Randomization](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#thing-randomization)
-[Nothing](https://github.com/garbagemule/MobArena/wiki/Item-and-Reward-Syntax#nothing)
-The following sections explain how each Thing works and where they are supported. For class items that are not supported by the item syntax, check out [Class Chests](https://github.com/garbagemule/MobArena/wiki/Class-Chests).
-
-Items
