@@ -2,6 +2,8 @@ I have spent thousands of hours designing, developing, and building Chunk Wars -
 
 SLiPCoR
 
+If you meet SLiPCoR online, make sure to ask him if he's updated his plugins yet.
+
 Ffaen
 
 
