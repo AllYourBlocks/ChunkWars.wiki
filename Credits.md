@@ -16,7 +16,7 @@ If you meet SLiPCoR online, make sure to ask him if he's updated his plugins yet
 Gave us some incredibly useful advice on MarkerRepositioners in Minecraft?!
 
 
-## [sZPeddy]
+## [sZPeddy](https://www.youtube.com/@sZPeddy)
 
 
 ## Beta Testers
