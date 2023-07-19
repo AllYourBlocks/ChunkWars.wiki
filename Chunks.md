@@ -21,17 +21,30 @@ Lower Level Loot Altar
 
 Storeroom Chest
 
-|        Item       | 1-4 stacks of |
+| Item              | 1-4 stacks of |
 |-------------------|---------------|
-| Apple             |      1–3      |
-| Bread             |      1–3      |
-| Coal              |      3–8      |
-| Iron Ingot        |      1–5      |
-| Redstone Dust     |      4–9      |
-| Gold Ingot        |      1–3      |
-| Enchanted Book[F] |       1       |
-| Iron Pickaxe      |       1       |
-Libary Chest
+| Apple             | 1–3           |
+| Bread             | 1–3           |
+| Coal              | 3–8           |
+| Iron Ingot        | 1–5           |
+| Redstone Dust     | 4–9           |
+| Gold Ingot        | 1–3           |
+| Enchanted Book[F] | 1             |
+| Iron Pickaxe      | 1             |
+
+Library Chest
+
+Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
+
+| Item                             | 1 stack of | 2-10 stacks of |
+|----------------------------------|------------|----------------|
+| Eye Armor Trim Smithing Template | 1          | —              |
+| Paper                            | —          | 2–7            |
+| Book                             | —          | 1–3            |
+| Enchanted Book[F]                | —          | 1              |
+| Compass                          | —          | 1              |
+| Empty Map                        | —          | 1              |
+| Iron Pickaxe                     |            | 1              |
 
 
 
