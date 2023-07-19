@@ -5,6 +5,7 @@ screenshot of full options panel
 
 Reset all options to default
 
+#
 
 2 Teams
 
@@ -21,5 +22,6 @@ Vintage Arena
 
 Toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
 
+#
 
 Close-up shots of each section of the Options Panel
