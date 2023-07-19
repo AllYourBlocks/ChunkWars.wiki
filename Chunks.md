@@ -10,7 +10,7 @@ bit of info on each chunk along with a screenshot, and a link?!
 
 # Home
 
-The Home Chunk blends 
+The Home Chunk blends elements of Minecraft Village (so we can have a starting house), Stronghold, (in order to give specific pieces of Armor) and Sunflower Plains (for flower completeness).
 
 
 Loot Altars
