@@ -32,9 +32,8 @@ pvpstats.top | get other player's statistics | 🟢 true
 pvpstats.nonewbie | the player does not need noob protection | 🟢 true
 pvpstats.wipe | wipe statistics completely | 🟡 op
 
-| Item                             | Stack Size |      |
+| Item                             | 1 stack of | 2-3 stacks of |
 |----------------------------------|------------|------|
-|                                  | 1×         | 2–3× |
 | Nothing[F]                       | 1          | —    |
 | Apple                            | —          | 1–3  |
 | Bread                            | —          | 1–3  |
