@@ -12,6 +12,8 @@ Reset all options to default
 
 Toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
 
+#
+
 Modern Arena
 6x6 and the Modern Chunks
 Vintage Arena
