@@ -18,8 +18,8 @@ Loot Altars
 
 Each Minecraft Stronghold Altar Chest contains items from 2 pools of possible stacks, generated from the following loot table.
 
-|               Item               | 1 stack from | 2-3 stacks from |
-|:--------------------------------:|:------------:|:---------------:|
+| Item                             | 1 stack from | 2-3 stacks from |
+|----------------------------------|--------------|-----------------|
 | Empty Slot                       | 1            | -               |
 | Apple                            | -            | 1-3             |
 | Bread                            | -            | 1-3             |
