@@ -12,6 +12,14 @@ bit of info on each chunk along with a screenshot, and a link?!
 
 The Home Chunk blends elements of Minecraft Village (so we can have a starting house), Stronghold, (in order to give specific pieces of Armor) and Sunflower Plains (for flower completeness).
 
+Oak Tree
+
+Birch Tree
+
+Meeting Point
+
+Cows, Pigs, Chickens in a Pen
+
 
 Loot Altars
 
@@ -122,6 +130,56 @@ The Chunk Wars Storeroom Chest contains the following
 
 
 # Village
+
+Villages generate naturally in plains, savanna, taiga, meadows, snowy plains, and desert biomes.
+
+The Chunk Wars Village Chunk is in a Taiga biome, so that we can include
+
+Only fletcher houses in taiga villages contain chests.
+
+In Java Edition, each village fletcher chest contains 1–5 item stacks, with the following distribution:
+
+| Item    | 1-5 stacks from |
+|---------|-----------------|
+| Arrow   | 1-3             |
+| Egg     | 1-3             |
+| Emerald | 1               |
+| Feather | 1-3             |
+| Flint   | 1-3             |
+| Stick   | 1-3             |
+
+All weaponsmiths contain chests.
+
+In Java Edition, each village weaponsmith chest contains 3–8 item stacks, with the following distribution:
+
+
+| Item                | 3-8 stacks from |
+|---------------------|-----------------|
+| Apple               | 1-3             |
+| Bread               | 1-3             |
+| Diamond             | 1-3             |
+| Diamond Horse Armor | 1               |
+| Gold Ingot          | 1-3             |
+| Golden Horse Armor  | 1               |
+| Iron Boots          | 1               |
+| Iron Chestplate     | 1               |
+| Iron Helmet         | 1               |
+| Iron Horse Armor    | 1               |
+| Iron Ingot          | 1-5             |
+| Iron Leggings       | 1               |
+| Iron Pickaxe        | 1               |
+| Iron Sword          | 1               |
+| Oak Sapling         | 3-7             |
+| Obsidian            | 3-7             |
+| Saddle              | 1               |
+
+
+
+
+
+
+
+
 
 
 
