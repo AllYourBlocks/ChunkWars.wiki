@@ -18,6 +18,7 @@ The Home Chunk blends
 
 Node |  Permission | Default
 -- | -- | --
+-- | test | --
 pvpstats.cleanup | remove duplicate names | 🟡 op
 pvpstats.config | read and alter config values | 🟡 op
 pvpstats.count | have your kills counted | 🟢 true
