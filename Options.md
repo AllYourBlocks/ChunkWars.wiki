@@ -42,6 +42,8 @@ Each of the options in this section can be ON or OFF at the same time.
 
 Mutually exclusive, so toggling either of the difficulty options to ON will automatically toggle the other 3 options to OFF.
 
+Reference... https://minecraft.fandom.com/wiki/Difficulty#Easy
+
 ### Peaceful
 
 Sets the Difficulty level to Peaceful on game start.
