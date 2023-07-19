@@ -311,22 +311,5 @@ Your opponents will need to correctly complete and light their own portal in ord
 # The End
 
 
-| Item                                   | Number |
-|----------------------------------------|--------|
-| **Upper Level Chest 1**                |        |
-| Iron Ingot                             | 5      |
-| Apple                                  | 3      |
-| **Upper Level Chest 2**                |        |
-| Paper                                  | 15     |
-| Diamond                                | 3      |
-| **Mid Level Chest 1**                  |        |
-| Music Disc (Relic)                     | 1      |
-| Raiser Armor Trim Smithing Template    | 1      |
-| Shaper Armor Trim Smithing Template    | 1      |
-| Sheaf Pottery Sherd                    | 1      |
-| Wayfinder Armor Trim Smithing Template | 1      |
-
-
-
 
 
