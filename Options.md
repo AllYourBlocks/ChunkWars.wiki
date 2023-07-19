@@ -73,6 +73,20 @@ Hostile [mobs](https://minecraft.fandom.com/wiki/Mob) deal approximately 11⁄2 
 
 
 
+
+Peaceful — Enemies can’t spawn. If an enemy is spawned forcefully, using an egg or a spawn command, they will instantly vanish upon spawning. Player health regenerates quickly; however, it’s still possible to die if your health is taken down to 0 — for example, if you fall down in lava. The hunger meter never depletes. If changing from any higher difficulty down to Peaceful, all hostile and neutral enemies will disappear.
+
+Easy — Enemies spawn, but they deal less damage than they would on Normal or Hard. If the hunger meter depletes, a player’s health will tick down until they have 5 hearts left. Enemies like Cave Spiders can’t poison players, Zombies can’t break down doors, and enemies deal between 0.5 to 1 hearts of damage.
+
+Normal — Enemies spawn, and deal between 1 and 1.5 hearts of damage. If the hunger meter depletes, a player’s health will tick down until they have 0.5 hearts left. Vindicators can break doors.
+
+Hard — Enemies spawn, dealing greater damage than on Normal. If the hunger meter depletes, a player’s health will tick down until they die. Zombies can break wooden doors.
+
+
+
+
+
+
 # Gameplay options
 
 Each of the options in this section can be ON or OFF at the same time.
