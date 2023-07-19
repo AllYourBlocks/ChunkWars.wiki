@@ -20,26 +20,26 @@ The Home Chunk blends
 |----------------------------------|------------|---------------|
 | Empty Slot                       | 1          | -             |
 | Apple                            | -          | 1-3           |
-| Bread                            | —          | 1-3           |
-| Iron Ingot                       | —          | 1-5           |
-| Ender Pearl                      | —          | 1             |
-| Redstone Dust                    | —          | 4-9           |
-| Gold Ingot                       | —          | 1-3           |
-| Iron Pickaxe                     | —          | 1             |
-| Iron Sword                       | —          | 1             |
-| Iron Helmet                      | —          | 1             |
-| Iron Chestplate                  | —          | 1             |
-| Iron Leggings                    | —          | 1             |
-| Iron Boots                       | —          | 1             |
-| Eye Armor Trim Smithing Template | 1          | —             |
-| Diamond                          | —          | 1-3           |
-| Music Disc (otherside)           | —          | 1             |
-| Enchanted Book                   | —          | 1             |
-| Saddle                           | —          | 1             |
-| Iron Horse Armor                 | —          | 1             |
-| Golden Apple                     | —          | 1             |
-| Golden Horse Armor               | —          | 1             |
-| Diamond Horse Armor              | —          | 1             |
+| Bread                            | -          | 1-3           |
+| Iron Ingot                       | -          | 1-5           |
+| Ender Pearl                      | -          | 1             |
+| Redstone Dust                    | -          | 4-9           |
+| Gold Ingot                       | -          | 1-3           |
+| Iron Pickaxe                     | -          | 1             |
+| Iron Sword                       | -          | 1             |
+| Iron Helmet                      | -          | 1             |
+| Iron Chestplate                  | -          | 1             |
+| Iron Leggings                    | -          | 1             |
+| Iron Boots                       | -          | 1             |
+| Eye Armor Trim Smithing Template | 1          | -             |
+| Diamond                          | -          | 1-3           |
+| Music Disc (otherside)           | -          | 1             |
+| Enchanted Book                   | -          | 1             |
+| Saddle                           | -          | 1             |
+| Iron Horse Armor                 | -          | 1             |
+| Golden Apple                     | -          | 1             |
+| Golden Horse Armor               | -          | 1             |
+| Diamond Horse Armor              | -          | 1             |
 
 
 
