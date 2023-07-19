@@ -25,16 +25,26 @@ Vintage Arena
 Mutually exclusive, so toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
 
 #
+These options can all be ON or OFF concurrently
 
 Nether
+
 The End
+
 Random
+
 Condensed
+
 Infested
 
 #
 
 Peaceful
+
 Easy
+
 Normal
+
 Hard
+
+Mutually exclusive, so toggling either of the difficulty options to ON will automatically toggle the other 3 options to OFF.
