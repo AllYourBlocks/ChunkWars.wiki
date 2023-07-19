@@ -15,6 +15,13 @@ The Home Chunk blends
 
 Upper Level Loot Altar
 
+The Upper Level Loot Altar contains the following items
+| Item        | Number |
+|-------------|--------|
+| Bread       | 3      |
+| Iron Helmet | 1      |
+| Saddle      | 1      |
+
 Lower Level Loot Altar
 
 Storeroom Chest
