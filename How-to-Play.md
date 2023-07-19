@@ -29,3 +29,5 @@ If you steal your opponents' bed you must place it in the same spot your bed sta
 If you have pre-arranged teams, and you know who is going to play on which team, then simply select the correct gamemode, 2-teams or 4-teams, and then have each player join their team by right clicking the team selection signs in the lobby.
 
 ## Automatic Team Selection
+
+# Sumo
