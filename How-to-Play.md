@@ -22,3 +22,4 @@ If you steal your opponents' bed you must place it in the same spot your bed sta
 
 
 
+# Starting a Game
