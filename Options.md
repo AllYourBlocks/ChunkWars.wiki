@@ -70,7 +70,10 @@ Each of the options in this section can be ON or OFF at the same time.
 
 ### Daylight Cycle
 
-### Weather
+### Weather Cycle
+
+Rain or Thunder ON / OFF
+(worth thinking about?)
 
 #
 Each of the options in this section can be ON or OFF at the same time.
