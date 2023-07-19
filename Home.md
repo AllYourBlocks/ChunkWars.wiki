@@ -1,5 +1,11 @@
 Welcome to the ChunkWars wiki
 
+THIS IS A WORK IN PROGRESS
+
+This wiki is currently serving as a location to dump and gather all relevant information relating to Chunk Wars, from various sources, including my development notes, balance thoughts and conversations, and temporary info from the Minecraft wiki.
+
+#
+
 
 This wiki serves a dual purpose. To be a resource to players wanting more information about the game, and to be a record of the design, gameplay, and balancing decisions I have made, along with their rationale, during building Chunk Wars.
 
