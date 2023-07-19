@@ -20,7 +20,7 @@ If you steal your opponents' bed you must place it in the same spot your bed sta
 
 (if this is not possible, for example if your home chunk has been exploded then 'as close as possible to where it was, preferably at the surface level of the chunk near the back corner - use your own judgement and play with honour here.
 
-
+# Rules
 
 # Starting a Game
 
