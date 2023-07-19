@@ -8,24 +8,23 @@ Close-up shots of each section of the Options Panel within the relevant section
 Reset all options to default
 
 #
+The options in this section are mutually exclusive. Toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
 
 2 Teams
 
 4 Teams
 
-Mutually exclusive, so toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
-
 #
+
+The options in this section are mutually exclusive. Toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
 
 Modern Arena
 6x6 and the Modern Chunks
 Vintage Arena
 5x5 and the Vintage Chunks
 
-Mutually exclusive, so toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
-
 #
-These options can all be ON or OFF concurrently
+Each of the options in this section can be ON or OFF at the same time.
 
 Nether
 
@@ -51,7 +50,7 @@ Mutually exclusive, so toggling either of the difficulty options to ON will auto
 
 #
 
-These options can all be ON or OFF concurrently
+Each of the options in this section can be ON or OFF at the same time.
 
 Respawn
 
@@ -64,12 +63,14 @@ Bed Status
 Friendly Fire
 
 #
+Each of the options in this section can be ON or OFF at the same time.
 
 Daylight Cycle
 
 Weather
 
 #
+Each of the options in this section can be ON or OFF at the same time.
 
 Bonus Chest
 
