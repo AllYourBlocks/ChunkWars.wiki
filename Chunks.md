@@ -68,18 +68,16 @@ SCREENSHOT
 
 Storeroom Chest
 
-| **Item**           | **Stack Size**       |
-|--------------------|----------------------|
-| Apple              | 1–3                  |
-| Bread              | 1–3                  |
-| Coal               | 3–8                  |
-| Iron Ingot         | 1–5                  |
-| Redstone Dust      | 4–9                  |
-| Gold Ingot         | 1–3                  |
-| Enchanted Book     | 1                    |
-| Iron Pickaxe       | 1                    |
-| **_last checked_** |                      |
-| **_v1.20.1_**      | **_19 / 07 / 2023_** |
+| Item           | Stack Size |
+|----------------|------------|
+| Apple          | 1-3        |
+| Bread          | 1-3        |
+| Coal           | 3-8        |
+| Enchanted Book | 1          |
+| Gold Ingot     | 1-3        |
+| Iron Ingot     | 1-3        |
+| Iron Pickaxe   | 1          |
+| Redstone Dust  | 4-9        |
 
 Library Chest
 
