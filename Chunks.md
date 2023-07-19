@@ -13,23 +13,7 @@ bit of info on each chunk along with a screenshot, and a link?!
 The Home Chunk blends 
 
 
-Upper Level Loot Altar
-
-The Upper Level Loot Altar contains the following items
-| Item        | Number |
-|-------------|--------|
-| Bread       | 3      |
-| Iron Helmet | 1      |
-| Saddle      | 1      |
-
-Lower Level Loot Altar
-
-| Item          | Number |
-|---------------|--------|
-| Gold Ingot    | 3      |
-| Bread         | 3      |
-| Iron Leggings | 1      |
-
+Loot Altars
 
 Our Altar Chest use the following
 Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks, with the following distribution
@@ -59,6 +43,25 @@ Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks
 | Golden Horse Armor               | -          | 1             |
 | Diamond Horse Armor              | -          | 1             |
 
+
+
+
+
+The Upper-Level Loot Altar contains the following items
+
+| Item        | Number |
+|-------------|--------|
+| Bread       | 3      |
+| Iron Helmet | 1      |
+| Saddle      | 1      |
+
+Lower-Level Loot Altar
+
+| Item          | Number |
+|---------------|--------|
+| Gold Ingot    | 3      |
+| Bread         | 3      |
+| Iron Leggings | 1      |
 
 
 
