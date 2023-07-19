@@ -65,8 +65,6 @@ SCREENSHOT
 
 
 
-
-
 Library Chest
 
 Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
@@ -82,24 +80,39 @@ Each Stronghold Library Chest....
 | Paper                            | -            | 2-7              |
 
 
+The Chunk Wars Library Chest contains
 
+| Item                         | Number |
+|------------------------------|--------|
+| Paper                        | 14     |
+| Book                         | 3      |
+| Compass                      | 1      |
+| Empty Map                    | 1      |
+| Enchanted Book (Piercing II) | 1      |
 
 Storeroom Chest
-stronghold storeroom chest contains 1–4 item stacks, with the following distribution:
 
-| Item           | Stack Size |
-|----------------|------------|
-| Apple          | 1-3        |
-| Bread          | 1-3        |
-| Coal           | 3-8        |
-| Enchanted Book | 1          |
-| Gold Ingot     | 1-3        |
-| Iron Ingot     | 1-3        |
-| Iron Pickaxe   | 1          |
-| Redstone Dust  | 4-9        |
+Minecraft Stronghold Storeroom Chests contain items drawn from the following pool
 
+| Item           | 1-4 stacks from |
+|----------------|-----------------|
+| Apple          | 1-3             |
+| Bread          | 1-3             |
+| Coal           | 3-8             |
+| Enchanted Book | 1               |
+| Gold Ingot     | 1-3             |
+| Iron Ingot     | 1-3             |
+| Iron Pickaxe   | 1               |
+| Redstone Dust  | 4-9             |
 
+The Chunk Wars Storeroom Chest contains the following
 
+| Item                         | Number |
+|------------------------------|--------|
+| Coal                         | 8      |
+| Apple                        | 3      |
+| Enchanted Book (Loyalty III) | 1      |
+| Iron Pickaxe                 | 1      |
 
 ![acacia_door_bottom](https://github.com/AllYourBlocks/ChunkWars/assets/85025007/57a1d9be-3637-4b17-a294-21067b9ecc92) 
 
