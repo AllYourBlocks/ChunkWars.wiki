@@ -7,7 +7,8 @@ Close-up shots of each section of the Options Panel within the relevant section
 
 Reset all options to default
 
-#
+# Arena options
+
 The options in this section are mutually exclusive. Toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
 
 ## 2 Teams
@@ -15,7 +16,6 @@ The options in this section are mutually exclusive. Toggling the 2 Teams option 
 ## 4 Teams
 
 #
-
 The options in this section are mutually exclusive. Toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
 
 ## Modern Arena
@@ -36,7 +36,7 @@ Each of the options in this section can be ON or OFF at the same time.
 
 ## Infested
 
-#
+# Difficulty
 
 ## Peaceful
 
