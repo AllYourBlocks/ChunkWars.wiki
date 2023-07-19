@@ -5,20 +5,6 @@ There are 16 unique chunks, and The End 'chunks' makes 17 in total.
 bit of info on each chunk along with a screenshot, and a link?!
 
 
-\begin{table}[]
-\begin{tabular}{lll}
-Item                             & 1 stack of & 2-10 stacks of \\
-Eye Armor Trim Smithing Template & 1          & —              \\
-Paper                            & —          & 2–7            \\
-Book                             & —          & 1–3            \\
-Enchanted Book{[}F{]}            & —          & 1              \\
-Compass                          & —          & 1              \\
-Empty Map                        & —          & 1             
-\end{tabular}
-\end{table}
-
-
-
 
 
 
