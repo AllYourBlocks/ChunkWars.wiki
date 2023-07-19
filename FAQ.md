@@ -9,7 +9,7 @@ If your question isn't answered here, or covered elsewhere in the wiki, please h
 Check out the [History]]() page and you
 
 
-## Why is it called Puzzle and not Parkour?
+## Why is it a Puzzle and not a Parkour?
 
 
 
