@@ -15,6 +15,26 @@ bit of info on each chunk along with a screenshot, and a link?!
 The Home Chunk blends 
 
 
+Upper Level Loot Altar
+
+Lower Level Loot Altar
+
+Storeroom Chest
+
+|        Item       | 1-4 stacks of |
+|:-----------------:|:-------------:|
+| Apple             |      1–3      |
+| Bread             |      1–3      |
+| Coal              |      3–8      |
+| Iron Ingot        |      1–5      |
+| Redstone Dust     |      4–9      |
+| Gold Ingot        |      1–3      |
+| Enchanted Book[F] |       1       |
+| Iron Pickaxe      |       1       |
+Libary Chest
+
+
+
 Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks, with the following distribution
 
 | Item                             | 1 stack of | 2-3 stacks of |
