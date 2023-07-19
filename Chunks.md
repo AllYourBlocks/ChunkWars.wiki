@@ -15,8 +15,8 @@ The Home Chunk blends
 
 Loot Altars
 
-Our Altar Chest use the following
-Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks, with the following distribution
+
+Each Minecraft Stronghold Altar Chest contains items from 2 pools of possible stacks, generated from the following loot table.
 
 | **Item**                         | **1 stack from** | **2-3 stacks from**  |
 |----------------------------------|------------------|----------------------|
@@ -69,16 +69,17 @@ SCREENSHOT
 
 Storeroom Chest
 
-| Item              | 1-4 stacks of |
-|-------------------|---------------|
-| Apple             | 1-3           |
-| Bread             | 1-3           |
-| Coal              | 3-8           |
-| Iron Ingot        | 1-5           |
-| Redstone Dust     | 4-9           |
-| Gold Ingot        | 1-3           |
-| Enchanted Book    | 1             |
-| Iron Pickaxe      | 1             |
+| **Item**       | **Stack Size**       |
+|----------------|----------------------|
+| Apple          | 1–3                  |
+| Bread          | 1–3                  |
+| Coal           | 3–8                  |
+| Iron Ingot     | 1–5                  |
+| Redstone Dust  | 4–9                  |
+| Gold Ingot     | 1–3                  |
+| Enchanted Book | 1                    |
+| Iron Pickaxe   | 1                    |
+| **_v1.20.1_**  | **_19 / 07 / 2023_** |
 
 Library Chest
 
