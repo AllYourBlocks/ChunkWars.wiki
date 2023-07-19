@@ -12,8 +12,11 @@ If you meet SLiPCoR online, make sure to ask him if he's updated his plugins yet
 ## [Ffaen](https://github.com/ffaen)
 
 
-[Detry](
+## [Detry](
 Gave us some incredibly useful advice on MarkerRepositioners in Minecraft?!
 
 
-[sZPeddy]
+## [sZPeddy]
+
+
+## Beta Testers
