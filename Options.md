@@ -10,7 +10,7 @@ Reset all options to default
 #
 The options in this section are mutually exclusive. Toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
 
-2 Teams
+## 2 Teams
 
 4 Teams
 
