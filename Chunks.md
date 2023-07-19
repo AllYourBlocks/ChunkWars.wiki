@@ -23,13 +23,13 @@ Storeroom Chest
 
 | Item              | 1-4 stacks of |
 |-------------------|---------------|
-| Apple             | 1–3           |
-| Bread             | 1–3           |
-| Coal              | 3–8           |
-| Iron Ingot        | 1–5           |
-| Redstone Dust     | 4–9           |
-| Gold Ingot        | 1–3           |
-| Enchanted Book[F] | 1             |
+| Apple             | 1-3           |
+| Bread             | 1-3           |
+| Coal              | 3-8           |
+| Iron Ingot        | 1-5           |
+| Redstone Dust     | 4-9           |
+| Gold Ingot        | 1-3           |
+| Enchanted Book    | 1             |
 | Iron Pickaxe      | 1             |
 
 Library Chest
