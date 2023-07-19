@@ -15,3 +15,11 @@ Table of Contents goes here in a helpful order
 [Museum](https://github.com/AllYourBlocks/ChunkWars/wiki/Museum)
 
 [Puzzle](https://github.com/AllYourBlocks/ChunkWars/wiki/Puzzle)
+
+
+
+
+Chests
+
+For the purposes of Chunk Wars gameplay, we don't care about the relative weightings in loot tables. We only care about whether a chest we pre-populate with resources could be generated in a vanilla Minecraft world. The relevant question is 'is it possible?' not 'is it likely?'
+
