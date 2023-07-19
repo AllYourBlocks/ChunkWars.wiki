@@ -16,7 +16,7 @@ The Home Chunk blends
 
 
 
-Node |  Permission | Default
+Item |  Stacks | Default
 -- | -- | --
 -- | test | test2 | --
 pvpstats.cleanup | remove duplicate names | 🟡 op
