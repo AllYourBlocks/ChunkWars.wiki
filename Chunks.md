@@ -54,6 +54,8 @@ The Upper-Level Loot Altar contains the following items
 | Iron Helmet | 1      |
 | Saddle      | 1      |
 
+SCREENSHOT
+
 Lower-Level Loot Altar
 
 | Item          | Number |
@@ -62,7 +64,7 @@ Lower-Level Loot Altar
 | Bread         | 3      |
 | Iron Leggings | 1      |
 
-
+SCREENSHOT
 
 
 
