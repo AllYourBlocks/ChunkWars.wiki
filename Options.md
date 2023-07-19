@@ -56,7 +56,8 @@ Each of the options in this section can be ON or OFF at the same time.
 
 ## Regeneration
 
-## One Shot (might be replacing this with Friendly Fire, if we can't get One Shot to work, otherwise panel will need tweaking to add or remove another option for centring purposes)
+## One Shot
+(might be replacing this with Friendly Fire, if we can't get One Shot to work, otherwise panel will need tweaking to add or remove another option for centring purposes)
 
 ## Bed Status
 
