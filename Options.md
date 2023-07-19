@@ -13,7 +13,7 @@ Reset all options to default
 
 4 Teams
 
-Toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
+Mutually exclusive, so toggling the 2 Teams option to ON will automatically toggle the 4 Teams option to OFF, and vice versa.
 
 #
 
@@ -22,7 +22,19 @@ Modern Arena
 Vintage Arena
 5x5 and the Vintage Chunks
 
-Toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
+Mutually exclusive, so toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
 
 #
 
+Nether
+The End
+Random
+Condensed
+Infested
+
+#
+
+Peaceful
+Easy
+Normal
+Hard
