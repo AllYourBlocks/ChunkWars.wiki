@@ -1,11 +1,11 @@
 I have spent thousands of hours designing, developing, and building Chunk Wars - but none of the seamless player experience you'll get from playing the game would have been possible without the people who helped or inspired me along the way.
 
-SLiPCoR
+[SLiPCoR](https://github.com/slipcor)
 
 If you meet SLiPCoR online, make sure to ask him if he's updated his plugins yet.
 
-Ffaen
+[Ffaen](https://github.com/ffaen)
 
 
-Detry
+[Detry](
 Gave us some incredibly useful advice on MarkerRepositioners in Minecraft?!
