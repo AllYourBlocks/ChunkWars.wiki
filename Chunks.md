@@ -42,7 +42,6 @@ Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks
 | Golden Apple                     | -             | 1              |
 | Golden Horse Armor               | -             | 1              |
 | Diamond Horse Armor              | -             | 1              |
-|                                  |               |                |
 |                                  | last checked: | 19 / 07 / 2023 |
 
 
