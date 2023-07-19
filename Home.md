@@ -5,7 +5,7 @@ Welcome to the ChunkWars wiki
 
 Table of Contents goes here in a helpful order
 
-[Frequently Asked Questions](https://github.com/AllYourBlocks/ChunkWars/wiki/Frequently-Asked-Questions-(FAQ))
+[Frequently Asked Questions](https://github.com/AllYourBlocks/ChunkWars/wiki/FAQ)
 
 [Chunks](https://github.com/AllYourBlocks/ChunkWars/wiki/Chunks)
 
