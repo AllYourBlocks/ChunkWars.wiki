@@ -1,7 +1,9 @@
 Options
 
 This is the Options Panel
-screenshot of full options panel
+Screenshot of full options panel
+Close-up shots of each section of the Options Panel within the relevant section
+
 
 Reset all options to default
 
@@ -24,4 +26,3 @@ Toggling the Modern Arena option to ON will automatically toggle the Vintage Are
 
 #
 
-Close-up shots of each section of the Options Panel
