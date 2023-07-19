@@ -12,39 +12,39 @@ The options in this section are mutually exclusive. Toggling the 2 Teams option 
 
 ## 2 Teams
 
-4 Teams
+## 4 Teams
 
 #
 
 The options in this section are mutually exclusive. Toggling the Modern Arena option to ON will automatically toggle the Vintage Arena option to OFF, and vice versa.
 
-Modern Arena
+## Modern Arena
 6x6 and the Modern Chunks
-Vintage Arena
+## Vintage Arena
 5x5 and the Vintage Chunks
 
 #
 Each of the options in this section can be ON or OFF at the same time.
 
-Nether
+## Nether
 
-The End
+## The End
 
-Random
+## Random
 
-Condensed
+## Condensed
 
-Infested
+## Infested
 
 #
 
-Peaceful
+## Peaceful
 
-Easy
+## Easy
 
-Normal
+## Normal
 
-Hard
+## Hard
 
 Mutually exclusive, so toggling either of the difficulty options to ON will automatically toggle the other 3 options to OFF.
 
@@ -52,51 +52,53 @@ Mutually exclusive, so toggling either of the difficulty options to ON will auto
 
 Each of the options in this section can be ON or OFF at the same time.
 
-Respawn
+## Respawn
 
-Regeneration
+## Regeneration
 
-One Shot (might be replacing this with Friendly Fire, if we can't get One Shot to work, otherwise panel will need tweaking to add or remove another option for centring purposes)
+## One Shot (might be replacing this with Friendly Fire, if we can't get One Shot to work, otherwise panel will need tweaking to add or remove another option for centring purposes)
 
-Bed Status
+## Bed Status
 
-Friendly Fire
-
-#
-Each of the options in this section can be ON or OFF at the same time.
-
-Daylight Cycle
-
-Weather
+## Friendly Fire
 
 #
 Each of the options in this section can be ON or OFF at the same time.
 
-Bonus Chest
+## Daylight Cycle
 
-Keep Inventory
+## Weather
 
-Iron Gear
+#
+Each of the options in this section can be ON or OFF at the same time.
 
-Ender Pearls
+## Bonus Chest
 
-Wither Skulls
+## Keep Inventory
 
-TNT
+## Iron Gear
 
-Potions
+## Ender Pearls
 
-Enchanting Table
+## Wither Skulls
 
-Anvil
+## TNT
 
-Spawn Eggs
+## Potions
 
-Redstone
+## Enchanting Table
 
-Troll
+## Anvil
 
-Jukebox
+## Spawn Eggs
+
+## Redstone
+is this really necessary? does it add to gameplay?
+
+## Troll
+is this really necessary? does it add to gameplay?
+
+## Jukebox
 
 #
 
