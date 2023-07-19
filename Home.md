@@ -21,5 +21,7 @@ Table of Contents goes here in a helpful order
 
 Chests
 
-For the purposes of Chunk Wars gameplay, we don't care about the relative weightings in loot tables. We only care about whether a chest we pre-populate with resources could be generated in a vanilla Minecraft world. The relevant question is 'is it possible?' not 'is it likely?'
+For the purposes of Chunk Wars gameplay, we only care about whether a chest we pre-populate with resources could be generated in a vanilla Minecraft world, we don't care about the relative weightings in loot tables. 
+
+The relevant question is 'is it possible?' not 'is it likely?'
 
