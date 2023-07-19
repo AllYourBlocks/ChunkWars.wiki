@@ -34,7 +34,7 @@ pvpstats.wipe | wipe statistics completely | 🟡 op
 
 | Item                             | 1 stack of | 2-3 stacks of |
 |----------------------------------|------------|------|
-| Nothing[F]                       | 1          | —    |
+| Empty Slot                       | 1          | —    |
 | Apple                            | —          | 1–3  |
 | Bread                            | —          | 1–3  |
 | Iron Ingot                       | —          | 1–5  |
