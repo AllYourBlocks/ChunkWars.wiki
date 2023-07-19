@@ -66,7 +66,26 @@ SCREENSHOT
 
 
 
+
+Library Chest
+
+Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
+Each Stronghold Library Chest....
+
+| Item                             | 1 stack from | 2-10 stacks from |
+|----------------------------------|--------------|------------------|
+| Book                             | -            | 1-3              |
+| Compass                          | -            | 1                |
+| Empty Map                        | -            | 1                |
+| Enchanted Book[F]                | -            | 1                |
+| Eye Armor Trim Smithing Template | 1            | -                |
+| Paper                            | -            | 2-7              |
+
+
+
+
 Storeroom Chest
+stronghold storeroom chest contains 1–4 item stacks, with the following distribution:
 
 | Item           | Stack Size |
 |----------------|------------|
@@ -79,18 +98,6 @@ Storeroom Chest
 | Iron Pickaxe   | 1          |
 | Redstone Dust  | 4-9        |
 
-Library Chest
-
-Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
-
-| Item                             | 1 stack of | 2-10 stacks of |
-|----------------------------------|------------|----------------|
-| Eye Armor Trim Smithing Template | 1          | -              |
-| Paper                            | -          | 2-7            |
-| Book                             | -          | 1-3            |
-| Enchanted Book[F]                | -          | 1              |
-| Compass                          | -          | 1              |
-| Empty Map                        | -          | 1              |
 
 
 
