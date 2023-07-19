@@ -1,0 +1,118 @@
+
+
+# Home
+
+The Home Chunk blends elements of Minecraft Village (so we can have a starting house), Stronghold, (in order to give specific pieces of Armor) and Sunflower Plains (for flower completeness).
+
+Oak Tree
+
+Birch Tree
+
+Meeting Point
+
+Cows, Pigs, Chickens in a Pen
+
+
+Loot Altars
+
+
+Each Minecraft Stronghold Altar Chest contains items from 2 pools of possible stacks, generated from the following loot table.
+
+| Item                             | 1 stack from | 2-3 stacks from |
+|----------------------------------|--------------|-----------------|
+| Empty Slot                       | 1            | -               |
+| Apple                            | -            | 1-3             |
+| Bread                            | -            | 1-3             |
+| Diamond                          | -            | 1-3             |
+| Diamond Horse Armor              | -            | 1               |
+| Enchanted Book                   | -            | 1               |
+| Ender Pearl                      | -            | 1               |
+| Eye Armor Trim Smithing Template | 1            | -               |
+| Gold Ingot                       | -            | 1-3             |
+| Golden Apple                     | -            | 1               |
+| Golden Horse Armor               | -            | 1               |
+| Iron Boots                       | -            | 1               |
+| Iron Chestplate                  | -            | 1               |
+| Iron Helmet                      | -            | 1               |
+| Iron Horse Armor                 | -            | 1               |
+| Iron Ingot                       | -            | 1-5             |
+| Iron Leggings                    | -            | 1               |
+| Iron Pickaxe                     | -            | 1               |
+| Iron Sword                       | -            | 1               |
+| Music Disc (otherside)           | -            | 1               |
+| Redstone Dust                    | -            | 4-9             |
+| Saddle                           | -            | 1               |
+
+The Upper-Level Loot Altar contains the following items
+
+| Item        | Number |
+|-------------|--------|
+| Bread       | 3      |
+| Iron Helmet | 1      |
+| Saddle      | 1      |
+
+SCREENSHOT
+
+Lower-Level Loot Altar
+
+| Item          | Number |
+|---------------|--------|
+| Gold Ingot    | 3      |
+| Bread         | 3      |
+| Iron Leggings | 1      |
+
+SCREENSHOT
+
+
+
+Library Chest
+
+Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
+Each Stronghold Library Chest....
+
+| Item                             | 1 stack from | 2-10 stacks from |
+|----------------------------------|--------------|------------------|
+| Book                             | -            | 1-3              |
+| Compass                          | -            | 1                |
+| Empty Map                        | -            | 1                |
+| Enchanted Book[F]                | -            | 1                |
+| Eye Armor Trim Smithing Template | 1            | -                |
+| Paper                            | -            | 2-7              |
+
+
+The Chunk Wars Library Chest contains
+
+| Item                         | Number |
+|------------------------------|--------|
+| Paper                        | 14     |
+| Book                         | 3      |
+| Compass                      | 1      |
+| Empty Map                    | 1      |
+| Enchanted Book (Piercing II) | 1      |
+
+Storeroom Chest
+
+Minecraft Stronghold Storeroom Chests contain items drawn from the following pool
+
+| Item           | 1-4 stacks from |
+|----------------|-----------------|
+| Apple          | 1-3             |
+| Bread          | 1-3             |
+| Coal           | 3-8             |
+| Enchanted Book | 1               |
+| Gold Ingot     | 1-3             |
+| Iron Ingot     | 1-3             |
+| Iron Pickaxe   | 1               |
+| Redstone Dust  | 4-9             |
+
+The Chunk Wars Storeroom Chest contains the following
+
+| Item                         | Number |
+|------------------------------|--------|
+| Coal                         | 8      |
+| Apple                        | 3      |
+| Enchanted Book (Loyalty III) | 1      |
+| Iron Pickaxe                 | 1      |
+
+![acacia_door_bottom](https://github.com/AllYourBlocks/ChunkWars/assets/85025007/57a1d9be-3637-4b17-a294-21067b9ecc92) 
+
