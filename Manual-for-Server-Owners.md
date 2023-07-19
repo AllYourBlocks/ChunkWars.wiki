@@ -4,4 +4,4 @@ Include details from the Wiki - Draft.txt file that contains commands and datapa
 
 To 'push' commands out to the side and make them clickable and copyable, stick 4 spaces at the start of the line, like this...
 
- /gamerule doDaylightCycle false
+  /gamerule doDaylightCycle false
