@@ -50,7 +50,7 @@ pvpstats.wipe | wipe statistics completely | 🟡 op
 | Eye Armor Trim Smithing Template | 1          | —    |
 | Diamond                          | —          | 1–3  |
 | Music Disc (otherside)           | —          | 1    |
-| Enchanted Book[G]                | —          | 1    |
+| Enchanted Book                   | —          | 1    |
 | Saddle                           | —          | 1    |
 | Iron Horse Armor                 | —          | 1    |
 | Golden Apple                     | —          | 1    |
