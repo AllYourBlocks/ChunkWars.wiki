@@ -38,13 +38,13 @@ Each Library Chest in Minecraft generates items drawn from 2 pools, with the fol
 
 | Item                             | 1 stack of | 2-10 stacks of |
 |----------------------------------|------------|----------------|
-| Eye Armor Trim Smithing Template | 1          | —              |
-| Paper                            | —          | 2–7            |
-| Book                             | —          | 1–3            |
-| Enchanted Book[F]                | —          | 1              |
-| Compass                          | —          | 1              |
-| Empty Map                        | —          | 1              |
-| Iron Pickaxe                     |            | 1              |
+| Eye Armor Trim Smithing Template | 1          | -              |
+| Paper                            | -          | 2-7            |
+| Book                             | -          | 1-3            |
+| Enchanted Book[F]                | -          | 1              |
+| Compass                          | -          | 1              |
+| Empty Map                        | -          | 1              |
+
 
 
 
