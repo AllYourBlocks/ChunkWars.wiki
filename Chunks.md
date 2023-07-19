@@ -15,6 +15,7 @@ bit of info on each chunk along with a screenshot, and a link?!
 The Home Chunk blends 
 
 
+Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks, with the following distribution
 
 | Item                             | 1 stack of | 2-3 stacks of |
 |----------------------------------|------------|---------------|
