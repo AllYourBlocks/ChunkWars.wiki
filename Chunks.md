@@ -12,9 +12,7 @@ bit of info on each chunk along with a screenshot, and a link?!
 
 # Home
 
-
-
-
+The Home Chunk blends 
 
 
 
@@ -43,18 +41,31 @@ pvpstats.wipe | wipe statistics completely | 🟡 op
 
 # Village
 
+
+
 # Desert
+
+
 
 # Jungle
 
+
+
 # Ocean
+
+
 
 # Ice Spikes
 
+
+
 # Swamp
+
+
 
 # Cherry Grove
 (formerly Flower Forest)
+
 
 
 # Mushroom Island
@@ -66,21 +77,35 @@ Removing the Crying Obsidian from the Ruined Portal, and correctly completing th
 Your opponents will need to correctly complete and light their own portal in order to spawn in their Nether chunks on the other side of the arena.
 
 
-# Woodland Mansion
-
-# Pillager Outpost
-
-# Mountain
 
 # Badlands
 (formerly Mesa)
 
 
+
+# Pillager Outpost
+
+
+
+# Mountain
+
+
+
+# Woodland Mansion
+
+
+
 # Nether
+
+
 
 # Bastion
 
+
+
 # Nether Fortress
+
+
 
 # The End
 
