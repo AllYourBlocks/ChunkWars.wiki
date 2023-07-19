@@ -18,31 +18,31 @@ Loot Altars
 Our Altar Chest use the following
 Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks, with the following distribution
 
-| Item                             | 1 stack from | 2-3 stacks from  |
-|----------------------------------|--------------|------------------|
-| Empty Slot                       | 1            | -                |
-| Apple                            | -            | 1-3              |
-| Bread                            | -            | 1-3              |
-| Diamond                          | -            | 1-3              |
-| Diamond Horse Armor              | -            | 1                |
-| Enchanted Book                   | -            | 1                |
-| Ender Pearl                      | -            | 1                |
-| Eye Armor Trim Smithing Template | 1            | -                |
-| Gold Ingot                       | -            | 1-3              |
-| Golden Apple                     | -            | 1                |
-| Golden Horse Armor               | -            | 1                |
-| Iron Boots                       | -            | 1                |
-| Iron Chestplate                  | -            | 1                |
-| Iron Helmet                      | -            | 1                |
-| Iron Horse Armor                 | -            | 1                |
-| Iron Ingot                       | -            | 1-5              |
-| Iron Leggings                    | -            | 1                |
-| Iron Pickaxe                     | -            | 1                |
-| Iron Sword                       | -            | 1                |
-| Music Disc (otherside)           | -            | 1                |
-| Redstone Dust                    | -            | 4-9              |
-| Saddle                           | -            | 1                |
-| _last checked_                   | _v1.20.1_    | _19 / 07 / 2023_ |
+| **Item**                         | **1 stack from** | **2-3 stacks from**  |
+|----------------------------------|------------------|----------------------|
+| Empty Slot                       | 1                | -                    |
+| Apple                            | -                | 1-3                  |
+| Bread                            | -                | 1-3                  |
+| Diamond                          | -                | 1-3                  |
+| Diamond Horse Armor              | -                | 1                    |
+| Enchanted Book                   | -                | 1                    |
+| Ender Pearl                      | -                | 1                    |
+| Eye Armor Trim Smithing Template | 1                | -                    |
+| Gold Ingot                       | -                | 1-3                  |
+| Golden Apple                     | -                | 1                    |
+| Golden Horse Armor               | -                | 1                    |
+| Iron Boots                       | -                | 1                    |
+| Iron Chestplate                  | -                | 1                    |
+| Iron Helmet                      | -                | 1                    |
+| Iron Horse Armor                 | -                | 1                    |
+| Iron Ingot                       | -                | 1-5                  |
+| Iron Leggings                    | -                | 1                    |
+| Iron Pickaxe                     | -                | 1                    |
+| Iron Sword                       | -                | 1                    |
+| Music Disc (otherside)           | -                | 1                    |
+| Redstone Dust                    | -                | 4-9                  |
+| Saddle                           | -                | 1                    |
+| **_last checked_**               | **_v1.20.1_**    | **_19 / 07 / 2023_** |
 
 The Upper-Level Loot Altar contains the following items
 
