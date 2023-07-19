@@ -36,7 +36,8 @@ Each of the options in this section can be ON or OFF at the same time.
 
 ## Infested
 
-# Difficulty
+
+# Difficulty options
 
 ## Peaceful
 
@@ -48,7 +49,8 @@ Each of the options in this section can be ON or OFF at the same time.
 
 Mutually exclusive, so toggling either of the difficulty options to ON will automatically toggle the other 3 options to OFF.
 
-#
+
+# Gameplay options
 
 Each of the options in this section can be ON or OFF at the same time.
 
