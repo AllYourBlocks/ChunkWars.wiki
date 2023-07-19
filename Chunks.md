@@ -22,7 +22,7 @@ Lower Level Loot Altar
 Storeroom Chest
 
 |        Item       | 1-4 stacks of |
-|:-----------------:|:-------------:|
+|-------------------|---------------|
 | Apple             |      1–3      |
 | Bread             |      1–3      |
 | Coal              |      3–8      |
