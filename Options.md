@@ -39,15 +39,38 @@ Each of the options in this section can be ON or OFF at the same time.
 
 # Difficulty options
 
+
+Mutually exclusive, so toggling either of the difficulty options to ON will automatically toggle the other 3 options to OFF.
+
 ### Peaceful
+
+Sets the Difficulty level to Peaceful on game start.
+
+No [hostile mobs](https://minecraft.fandom.com/wiki/Mob#Hostile_mobs) can spawn naturally, except for [shulkers](https://minecraft.fandom.com/wiki/Shulker), [hoglins](https://minecraft.fandom.com/wiki/Hoglin), [zoglins](https://minecraft.fandom.com/wiki/Zoglin), [piglin brutes](https://minecraft.fandom.com/wiki/Piglin_brute), [evokers](https://minecraft.fandom.com/wiki/Evoker)‌[[Bedrock Edition](https://minecraft.fandom.com/wiki/Bedrock_Edition) only], [vindicators](https://minecraft.fandom.com/wiki/Vindicator)‌[[Bedrock Edition](https://minecraft.fandom.com/wiki/Bedrock_Edition) only], and the [ender dragon](https://minecraft.fandom.com/wiki/Ender_dragon). [Llamas](https://minecraft.fandom.com/wiki/Llama) are the only mob that can do damage to you in peaceful. No [spiders](https://minecraft.fandom.com/wiki/Spider), [cave spiders](https://minecraft.fandom.com/wiki/Cave_spider), [zombified piglins](https://minecraft.fandom.com/wiki/Zombified_piglin) or [endermen](https://minecraft.fandom.com/wiki/Endermen) – [neutral](https://minecraft.fandom.com/wiki/Mob#Neutral_mobs) rather than hostile mobs – can spawn naturally. When any of these mobs attempt to spawn (whether naturally, through [monster spawners](https://minecraft.fandom.com/wiki/Monster_spawner), [spawn eggs](https://minecraft.fandom.com/wiki/Spawn_egg), or [commands](https://minecraft.fandom.com/wiki/Commands)), they are removed from the game instantaneously. When the difficulty is switched from any other setting to Peaceful, all mobs that are not allowed to spawn on Peaceful are removed from the world. Players regain [health](https://minecraft.fandom.com/wiki/Health) rapidly over time. Despite this, it is still possible to [die](https://minecraft.fandom.com/wiki/Health#Death) if damage is received quickly enough. [TNT](https://minecraft.fandom.com/wiki/TNT) deals no direct damage to the player, but it does give knockback still, meaning a player can be killed by it if it launches them too far upward. The [hunger bar](https://minecraft.fandom.com/wiki/Hunger_bar) never depletes; in [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition), players therefore cannot eat anything except [golden apples](https://minecraft.fandom.com/wiki/Golden_apple), [chorus fruits](https://minecraft.fandom.com/wiki/Chorus_fruit), [milk buckets](https://minecraft.fandom.com/wiki/Milk_bucket), [honey](https://minecraft.fandom.com/wiki/Honey_Bottle) and [suspicious stew](https://minecraft.fandom.com/wiki/Suspicious_stew), unless the player switched to Peaceful when their hunger bar was below the maximum. Players can eat normally in [Bedrock Edition](https://minecraft.fandom.com/wiki/Bedrock_Edition). Additionally, if the hunger bar is below the maximum, it regenerates quickly.
+
+[End portals](https://minecraft.fandom.com/wiki/End_portal) cannot be activated by the player in Peaceful difficulty, because it is impossible to acquire the twelve [eyes of ender](https://minecraft.fandom.com/wiki/Eyes_of_ender) necessary to activate an end portal by killing endermen.[[note 1]](https://minecraft.fandom.com/wiki/Difficulty#cite_note-1) However, it is possible for an end portal to be activated by naturally generating with an eye of ender already embedded within all 12 end portal frames. For any given end portal, there is only a 1 in a trillion chance of this happening.[[note 2]](https://minecraft.fandom.com/wiki/Difficulty#cite_note-2) However, because of the huge number of possible seeds, over 8 million seeds are known to generate such end portals. [[1]](https://minecraft.fandom.com/wiki/Difficulty#cite_note-3)
+
+Also, not all advancements / achievements can be completed in Peaceful difficulty.
 
 ### Easy
 
+Sets the Difficulty level to Easy on game start.
+
+Hostile [mobs](https://minecraft.fandom.com/wiki/Mob) spawn, but they deal 1⁄2 of the damage they would on Normal difficulty plus 1♥. The hunger bar can deplete, damaging the player until 10♥♥♥♥♥ remain if it drains completely. [Cave spiders](https://minecraft.fandom.com/wiki/Cave_spider) and [bees](https://minecraft.fandom.com/wiki/Bee) cannot poison players on Easy difficulty, and the [wither](https://minecraft.fandom.com/wiki/Wither) does not cause the [Wither effect](https://minecraft.fandom.com/wiki/Wither_(status_effect)), although [wither skeletons](https://minecraft.fandom.com/wiki/Wither_skeleton) do. [Lightning](https://minecraft.fandom.com/wiki/Lightning) sets only the struck block on fire, not surrounding blocks. [Zombies](https://minecraft.fandom.com/wiki/Zombie) do not break down doors, and do not turn [villagers](https://minecraft.fandom.com/wiki/Villager) into [zombie villagers](https://minecraft.fandom.com/wiki/Zombie_villager). [Zombies](https://minecraft.fandom.com/wiki/Zombie) and [skeletons](https://minecraft.fandom.com/wiki/Skeletons) don't wear full sets of armor. Hostile [mobs](https://minecraft.fandom.com/wiki/Mob) like [zombies](https://minecraft.fandom.com/wiki/Zombie), [skeletons](https://minecraft.fandom.com/wiki/Skeleton), [spiders](https://minecraft.fandom.com/wiki/Spider), [husks](https://minecraft.fandom.com/wiki/Husk) and [strays](https://minecraft.fandom.com/wiki/Stray) deal about 1♥ or 2♥ damage.
+
 ### Normal
+
+Sets the Difficulty level to Normal on game start.
+
+Hostile [mobs](https://minecraft.fandom.com/wiki/Mob) spawn and deal standard damage, about 2♥ or 3♥♥. The hunger bar can deplete, damaging the player until 1♥ remains if it drains completely. Zombies do not break down doors, but villagers killed by zombies have a 50% chance of turning into zombie villagers. Zombies and skeletons rarely wear sets of enchanted armor. [Vindicators](https://minecraft.fandom.com/wiki/Vindicator) can break doors.
 
 ### Hard
 
-Mutually exclusive, so toggling either of the difficulty options to ON will automatically toggle the other 3 options to OFF.
+Sets the Difficulty level to Hard on game start.
+
+Hostile [mobs](https://minecraft.fandom.com/wiki/Mob) deal approximately 11⁄2 times the damage they would deal on Normal difficulty, and in some cases drop higher-value items when killed. The hunger bar can deplete, not only damaging but also killing the player if it drains completely. [Zombies](https://minecraft.fandom.com/wiki/Zombie) can break through wooden [doors](https://minecraft.fandom.com/wiki/Door) and can spawn reinforcements when attacked. Spiders can spawn with a beneficial status effect ([speed](https://minecraft.fandom.com/wiki/Speed), [strength](https://minecraft.fandom.com/wiki/Strength), [regeneration](https://minecraft.fandom.com/wiki/Regeneration), and [invisibility](https://minecraft.fandom.com/wiki/Invisibility)), with these effects having a nearly infinite duration in [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition). Villagers killed by zombies always turn into zombie villagers. [Pillagers](https://minecraft.fandom.com/wiki/Pillager) spawn near the player, with their attacks dealing 4♥♥ damage. In [Bedrock Edition](https://minecraft.fandom.com/wiki/Bedrock_Edition), if the world type is infinite, they deal 5♥♥♥ damage.
+
+
 
 
 # Gameplay options
