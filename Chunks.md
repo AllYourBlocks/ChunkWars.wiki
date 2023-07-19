@@ -16,46 +16,30 @@ The Home Chunk blends
 
 
 
-Item |  Stacks | Default
--- | -- | --
--- | test | test2 | --
-pvpstats.cleanup | remove duplicate names | 🟡 op
-pvpstats.config | read and alter config values | 🟡 op
-pvpstats.count | have your kills counted | 🟢 true
-pvpstats.debug | start and stop debugging | 🟡 op
-pvpstats.debugkill | manually add a kill | 🟡 op
-pvpstats.migrate | migrate from one database type to another | 🟡 op
-pvpstats.opmessages | receive OP warnings when something is going wrong | 🟡 op
-pvpstats.purge | purge older entries | 🟡 op
-pvpstats.reload | reload the plugin | 🟡 op
-pvpstats.top | get other player's statistics | 🟢 true
-pvpstats.nonewbie | the player does not need noob protection | 🟢 true
-pvpstats.wipe | wipe statistics completely | 🟡 op
-
 | Item                             | 1 stack of | 2-3 stacks of |
-|----------------------------------|------------|------|
-| Empty Slot                       | 1          | —    |
-| Apple                            | —          | 1–3  |
-| Bread                            | —          | 1–3  |
-| Iron Ingot                       | —          | 1–5  |
-| Ender Pearl                      | —          | 1    |
-| Redstone Dust                    | —          | 4–9  |
-| Gold Ingot                       | —          | 1–3  |
-| Iron Pickaxe                     | —          | 1    |
-| Iron Sword                       | —          | 1    |
-| Iron Helmet                      | —          | 1    |
-| Iron Chestplate                  | —          | 1    |
-| Iron Leggings                    | —          | 1    |
-| Iron Boots                       | —          | 1    |
-| Eye Armor Trim Smithing Template | 1          | —    |
-| Diamond                          | —          | 1–3  |
-| Music Disc (otherside)           | —          | 1    |
-| Enchanted Book                   | —          | 1    |
-| Saddle                           | —          | 1    |
-| Iron Horse Armor                 | —          | 1    |
-| Golden Apple                     | —          | 1    |
-| Golden Horse Armor               | —          | 1    |
-| Diamond Horse Armor              | —          | 1    |
+|----------------------------------|------------|---------------|
+| Empty Slot                       | 1          | —             |
+| Apple                            | —          | 1–3           |
+| Bread                            | —          | 1–3           |
+| Iron Ingot                       | —          | 1–5           |
+| Ender Pearl                      | —          | 1             |
+| Redstone Dust                    | —          | 4–9           |
+| Gold Ingot                       | —          | 1–3           |
+| Iron Pickaxe                     | —          | 1             |
+| Iron Sword                       | —          | 1             |
+| Iron Helmet                      | —          | 1             |
+| Iron Chestplate                  | —          | 1             |
+| Iron Leggings                    | —          | 1             |
+| Iron Boots                       | —          | 1             |
+| Eye Armor Trim Smithing Template | 1          | —             |
+| Diamond                          | —          | 1–3           |
+| Music Disc (otherside)           | —          | 1             |
+| Enchanted Book                   | —          | 1             |
+| Saddle                           | —          | 1             |
+| Iron Horse Armor                 | —          | 1             |
+| Golden Apple                     | —          | 1             |
+| Golden Horse Armor               | —          | 1             |
+| Diamond Horse Armor              | —          | 1             |
 
 
 
