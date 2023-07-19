@@ -24,35 +24,14 @@ The Upper Level Loot Altar contains the following items
 
 Lower Level Loot Altar
 
-Storeroom Chest
-
-| Item              | 1-4 stacks of |
-|-------------------|---------------|
-| Apple             | 1-3           |
-| Bread             | 1-3           |
-| Coal              | 3-8           |
-| Iron Ingot        | 1-5           |
-| Redstone Dust     | 4-9           |
-| Gold Ingot        | 1-3           |
-| Enchanted Book    | 1             |
-| Iron Pickaxe      | 1             |
-
-Library Chest
-
-Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
-
-| Item                             | 1 stack of | 2-10 stacks of |
-|----------------------------------|------------|----------------|
-| Eye Armor Trim Smithing Template | 1          | -              |
-| Paper                            | -          | 2-7            |
-| Book                             | -          | 1-3            |
-| Enchanted Book[F]                | -          | 1              |
-| Compass                          | -          | 1              |
-| Empty Map                        | -          | 1              |
+| Item          | Number |
+|---------------|--------|
+| Gold Ingot    | 3      |
+| Bread         | 3      |
+| Iron Leggings | 1      |
 
 
-
-
+Our Altar Chest use the following
 Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks, with the following distribution
 
 | Item                             | 1 stack of | 2-3 stacks of |
@@ -79,6 +58,38 @@ Each Stronghold Altar Chest contains items drawn from 2 pools of possible stacks
 | Golden Apple                     | -          | 1             |
 | Golden Horse Armor               | -          | 1             |
 | Diamond Horse Armor              | -          | 1             |
+
+
+
+
+
+
+
+Storeroom Chest
+
+| Item              | 1-4 stacks of |
+|-------------------|---------------|
+| Apple             | 1-3           |
+| Bread             | 1-3           |
+| Coal              | 3-8           |
+| Iron Ingot        | 1-5           |
+| Redstone Dust     | 4-9           |
+| Gold Ingot        | 1-3           |
+| Enchanted Book    | 1             |
+| Iron Pickaxe      | 1             |
+
+Library Chest
+
+Each Library Chest in Minecraft generates items drawn from 2 pools, with the following distribution
+
+| Item                             | 1 stack of | 2-10 stacks of |
+|----------------------------------|------------|----------------|
+| Eye Armor Trim Smithing Template | 1          | -              |
+| Paper                            | -          | 2-7            |
+| Book                             | -          | 1-3            |
+| Enchanted Book[F]                | -          | 1              |
+| Compass                          | -          | 1              |
+| Empty Map                        | -          | 1              |
 
 
 
