@@ -25,30 +25,30 @@ Because the horizontal range for spawning mobs is 4 blocks from the monster spaw
 In Java Edition, each dungeon chest contains items drawn from 3 pools, with the following distribution:
 
 
-| Item                   | 1-3 stacks of | 1-4 stacks of | 3 stacks of |
-|------------------------|---------------|---------------|-------------|
-| Beetroot Seeds         | -             | 2-4           | -           |
-| Bone                   | -             | -             | 1-8         |
-| Bread                  | -             | 1             | -           |
-| Bucket                 | -             | 1             | -           |
-| Coal                   | -             | 1-4           | -           |
-| Diamond Horse Armor    | 1             | -             | -           |
-| Enchanted Book         | 1             | -             | -           |
-| Enchanted Golden Apple | 1             | -             | -           |
-| Gold Ingot             | -             | 1-4           | -           |
-| Golden Apple           | 1             | -             | -           |
-| Golden Horse Armor     | 1             | -             | -           |
-| Gunpowder              | -             | -             | 1-8         |
-| Iron Horse Armor       | 1             | -             | -           |
-| Iron Ingot             | -             | 1-4           | -           |
-| Melon Seeds            | -             | 2-4           | -           |
-| Music Disc (13)        | 1             | -             | -           |
-| Music Disc (cat)       | 1             | -             | -           |
-| Music Disc (otherside) | 1             | -             | -           |
-| Name Tag               | 1             | -             | -           |
-| Pumpkin Seeds          | -             | 2-4           | -           |
-| Redstone Dust          | -             | 1-4           | -           |
-| Rotten Flesh           | -             | -             | 1-8         |
-| Saddle                 | 1             | -             | -           |
-| String                 | -             | -             | 1-8         |
-| Wheat                  | -             | 1-4           | -           |
+| Item                   | 1-3 stacks from | 1-4 stacks from | 3 stacks from |
+|------------------------|-----------------|-----------------|---------------|
+| Beetroot Seeds         | -               | 2-4             | -             |
+| Bone                   | -               | -               | 1-8           |
+| Bread                  | -               | 1               | -             |
+| Bucket                 | -               | 1               | -             |
+| Coal                   | -               | 1-4             | -             |
+| Diamond Horse Armor    | 1               | -               | -             |
+| Enchanted Book         | 1               | -               | -             |
+| Enchanted Golden Apple | 1               | -               | -             |
+| Gold Ingot             | -               | 1-4             | -             |
+| Golden Apple           | 1               | -               | -             |
+| Golden Horse Armor     | 1               | -               | -             |
+| Gunpowder              | -               | -               | 1-8           |
+| Iron Horse Armor       | 1               | -               | -             |
+| Iron Ingot             | -               | 1-4             | -             |
+| Melon Seeds            | -               | 2-4             | -             |
+| Music Disc (13)        | 1               | -               | -             |
+| Music Disc (cat)       | 1               | -               | -             |
+| Music Disc (otherside) | 1               | -               | -             |
+| Name Tag               | 1               | -               | -             |
+| Pumpkin Seeds          | -               | 2-4             | -             |
+| Redstone Dust          | -               | 1-4             | -             |
+| Rotten Flesh           | -               | -               | 1-8           |
+| Saddle                 | 1               | -               | -             |
+| String                 | -               | -               | 1-8           |
+| Wheat                  | -               | 1-4             | -             |
