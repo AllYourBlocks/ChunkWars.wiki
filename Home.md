@@ -21,7 +21,7 @@ Wiki is in UK English, Minecraft items are in US English
 
 
 <details>
-<summary>Server Creation</summary>
+<summary>Test 2</summary>
 
 1 - test
 
