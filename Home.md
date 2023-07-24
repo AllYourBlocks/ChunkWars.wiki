@@ -13,7 +13,7 @@ Wiki is in UK English, Minecraft items are in US English
 <details>
 <summary>Server Creation</summary>
 
-1 - test
+1. test
 2 - test
 3 - test
 </details>
