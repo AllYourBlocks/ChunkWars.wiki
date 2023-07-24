@@ -4,6 +4,9 @@ THIS IS A WORK IN PROGRESS
 
 This wiki is currently serving as a location to dump and gather all relevant information relating to Chunk Wars, from various sources, including my development notes, balance thoughts and conversations, and temporary info from the Minecraft wiki. All this information will be rewritten from scratch before final version.
 
+
+Wiki is in UK English, Minecraft items are in US English
+
 #
 
 #
