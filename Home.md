@@ -104,21 +104,9 @@ The relevant question is "is it possible?" and not "is it likely?"
 
 
 
+## Linking within the same page
 
-<html>
-<body>
-<!--StartFragment--><h3 id="linking-to-heading-ids" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; font-size: 1.75rem; padding-top: 20px; color: rgb(33, 37, 41); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Linking to Heading IDs<a class="anchorjs-link " aria-label="Anchor" data-anchorjs-icon="" href="https://www.markdownguide.org/extended-syntax/#linking-to-heading-ids" style="box-sizing: border-box; color: rgb(0, 123, 255); text-decoration: none; background-color: transparent; opacity: 0; -webkit-font-smoothing: antialiased; font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h3><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(33, 37, 41); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">You can link to headings with custom IDs in the file by creating a<span> </span><a href="https://www.markdownguide.org/basic-syntax/#links" style="box-sizing: border-box; color: rgb(0, 123, 255); text-decoration: none; background-color: transparent;">standard link</a><span> </span>with a number sign (<code class="language-plaintext highlighter-rouge" style="box-sizing: border-box; font-family: SFMono-Regular, Menlo, Monaco, Consolas, &quot;Liberation Mono&quot;, &quot;Courier New&quot;, monospace; font-size: 14px; color: rgb(33, 37, 41); overflow-wrap: break-word;">#</code>) followed by the custom heading ID. These are commonly referred to as<span> </span><em style="box-sizing: border-box;">anchor links</em>.</p>
-
-Markdown | HTML | Rendered Output
--- | -- | --
-[Heading IDs](#heading-ids) | <a href="#heading-ids">Heading IDs</a> | Heading IDs
-
-<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(33, 37, 41); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Other websites can link to the heading by adding the custom heading ID to the full URL of the webpage (e.g,<span> </span><code class="language-plaintext highlighter-rouge" style="box-sizing: border-box; font-family: SFMono-Regular, Menlo, Monaco, Consolas, &quot;Liberation Mono&quot;, &quot;Courier New&quot;, monospace; font-size: 14px; color: rgb(33, 37, 41); overflow-wrap: break-word;">[Heading IDs](https://www.markdownguide.org/extended-syntax#heading-ids)</code>).</p><!--EndFragment-->
-</body>
-</html>
-Linking to Heading IDs
-You can link to headings with custom IDs in the file by creating a [standard link](https://www.markdownguide.org/basic-syntax/#links) with a number sign (#) followed by the custom heading ID. These are commonly referred to as anchor links.
-
-Markdown	HTML	Rendered Output
-[Heading IDs](#heading-ids)	<a href="#heading-ids">Heading IDs</a>	[Heading IDs](https://www.markdownguide.org/extended-syntax/#heading-ids)
-Other websites can link to the heading by adding the custom heading ID to the full URL of the webpage (e.g, [Heading IDs](https://www.markdownguide.org/extended-syntax#heading-ids)).
+| Links within the same page (in case page gets moved)           |   |
+|----------------------------------------------------------------|---|
+| [Linking within the same page](##Linking within the same page) |   |
+|                                                                |   |
