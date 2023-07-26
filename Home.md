@@ -8,7 +8,19 @@ This wiki is currently serving as a location to dump and gather all relevant inf
 Wiki is in UK English, Minecraft items are in US English
 
 
+| Test Table |          |          |   |   |
+|------------|----------|----------|---|---|
+|            | Column 1 | Column 2 |   |   |
+| Row 1      |          |          |   |   |
+| Row 2      |          |          |   |   |
+| <details>
+<summary>Test</summary>
 
+1 - test  
+2 - test  
+3 - test
+</details>           |          |          |   |   |
+|            |          |          |   |   |
 
 <details>
 <summary>Test</summary>
