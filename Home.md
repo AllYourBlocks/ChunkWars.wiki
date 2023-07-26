@@ -28,6 +28,7 @@ Wiki is in UK English, Minecraft items are in US English
 | Row 2                      |   |   |
 | Row 3                      |   |   |
 |                            |   |   |
+|                            |   |   |
 
 </details>
 
