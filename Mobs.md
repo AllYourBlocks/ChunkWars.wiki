@@ -7,9 +7,9 @@
 
 Passive mobs are harmless mobs (except for pufferfish) that do not attempt to attack the player, even when provoked or attacked. Most of them can be bred or tamed.
 
-Allay
-Axolotl
-Bat
+Allay  
+Axolotl  
+Bat  
 Camel
 Cat
 Chicken
