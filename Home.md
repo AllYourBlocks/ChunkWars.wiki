@@ -108,5 +108,5 @@ The relevant question is "is it possible?" and not "is it likely?"
 
 | Links within the same page (in case page gets moved)           |   |
 |----------------------------------------------------------------|---|
-| [Linking within the same page](#Linking within the same page) |   |
+| [Linking within the same page](#Linking-within-the-same-page) |   |
 |                                                                |   |
