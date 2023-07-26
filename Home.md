@@ -22,6 +22,8 @@ Wiki is in UK English, Minecraft items are in US English
 <details>
 <summary>Hidden Table</summary>
 
+
+
 | Inside a Collapsed Section |   |   |
 |----------------------------|---|---|
 | Row 1                      |   |   |
