@@ -108,5 +108,5 @@ The relevant question is "is it possible?" and not "is it likely?"
 
 | Links within the same page (in case page gets moved)           |   |
 |----------------------------------------------------------------|---|
-| [Link to Test header](#Test) |   |
+| [Link to Test header](#test) |   |
 |                                                                |   |
