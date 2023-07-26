@@ -35,7 +35,7 @@ Wiki is in UK English, Minecraft items are in US English
 
 
 
-
+# Test
 
 
 <details>
@@ -108,5 +108,5 @@ The relevant question is "is it possible?" and not "is it likely?"
 
 | Links within the same page (in case page gets moved)           |   |
 |----------------------------------------------------------------|---|
-| [Linking within the same page](#Linking-within-the-same-page) |   |
+| [Link to Test header](#Test) |   |
 |                                                                |   |
