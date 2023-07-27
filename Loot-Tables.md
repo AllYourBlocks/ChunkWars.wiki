@@ -1,0 +1,1 @@
+Page full of just the relevant Minecraft Loot Tables, which I then link to from the relevant places in the wiki, rather than filling up other pages with the info
