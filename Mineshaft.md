@@ -1,6 +1,12 @@
 # Mineshaft
 
+Mineshafts are generated structures found primarily in caves. They consist of interlinked 3×3 tunnels with incomplete raillines running through them with oak wood platforms bridging gaps or hanging in larger exposed caverns. Mineshafts are the only structures where cave spider monster spawners can be found.
+A unique variant of mineshafts made out of dark oak wood can generate on the surface in badlands biomes.
 
+Generation
+Mineshafts generate in any [Overworld](https://minecraft.fandom.com/wiki/Overworld) [biome](https://minecraft.fandom.com/wiki/Biome), usually underground or rarely in [oceans](https://minecraft.fandom.com/wiki/Ocean). They are generated before [chunk](https://minecraft.fandom.com/wiki/Chunk) features such as [ores](https://minecraft.fandom.com/wiki/Ore). Multiple mineshafts can generate near each other, producing larger complexes. When mineshafts intersect with [caves](https://minecraft.fandom.com/wiki/Cave) and [canyons](https://minecraft.fandom.com/wiki/Canyon), corridors generate a bridge of [planks](https://minecraft.fandom.com/wiki/Planks) suspended under [chains](https://minecraft.fandom.com/wiki/Chain) over empty space. When a mineshaft intersects with an [aquifer](https://minecraft.fandom.com/wiki/Aquifer), a barrier of solid blocks generates to prevent fluids from flowing into the mineshaft, often resulting in corridors cut off from the rest of the mineshaft.[[1]](https://minecraft.fandom.com/wiki/Mineshaft#cite_note-1)
+
+Mineshafts often generate on the surface in [badlands](https://minecraft.fandom.com/wiki/Badlands) biomes. Badlands mineshafts are composed of dark oak planks and [fences](https://minecraft.fandom.com/wiki/Fence) with railways more complete above ground. Since badlands biomes generate [gold ore](https://minecraft.fandom.com/wiki/Gold_ore) often and at higher altitudes, they are good places to easily find gold.
 
 All mineshafts have:
 
@@ -37,3 +43,5 @@ In [Java Edition](https://minecraft.fandom.com/wiki/Java_Edition), each mineshaf
 | Rails                  | -            | -               | 4-8           |
 | Redstone Dust          | -            | 4-9             | -             |
 | Torch                  | -            | -               | 1-16          |
+
+
